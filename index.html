@@ -1,0 +1,313 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href=""https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@300;400&display=swap" rel=""
+  />
+</head>
+  <body>
+ 
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="scanline"></div>
+ 
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">Sorup</a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta">Hire Me</button>
+</nav>
+ 
+<!-- HERO -->
+<section id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+ 
+  <div class="hero-content fade-up">
+    <div class="hero-tag">Available for work</div>
+    <h1 class="hero-name">Sorup<br>Das</h1>
+    <p class="hero-role">Full-Stack Developer &amp; EE Engineer</p>
+    <p class="hero-desc">I craft immersive digital experiences at the intersection of design and technology — building systems that are as beautiful as they are performant.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary"><span>Get In Touch</span></a>
+      <a href="#skills" class="btn-outline">View My Work</a>
+    </div>
+  </div>
+ 
+  <div class="hero-stats">
+    <div class="stat-item fade-up">
+      <!-- <div class="stat-num">05+</div> -->
+      <!-- <div class="stat-label">Years Exp.</div> -->
+    </div>
+    <div class="stat-item fade-up">
+      <!-- <div class="stat-num">42+</div> -->
+      <!-- <div class="stat-label">Projects</div> -->
+    </div>
+    <div class="stat-item fade-up">
+      <!-- <div class="stat-num">18+</div> -->
+      <!-- <div class="stat-label">Clients</div> -->
+    </div>
+  </div>
+ 
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</section>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header fade-up">
+    <div class="section-tag">Who I Am</div>
+    <h2 class="section-title">About Me</h2>
+  </div>
+ 
+  <div class="about-grid">
+    <div class="about-visual fade-up">
+      <div class="about-frame">
+        <div class="about-inner">
+          <div class="avatar-placeholder">SD</div>
+          <div class="about-name-tag">Sorup Das</div>
+          <div class="about-job">Full-Stack Engineer</div>
+          <div class="status-dot">Available to hire</div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="about-text fade-up">
+      <h3>Turning ideas into<br>digital reality.</h3>
+      <p>I'm a  beginner full-stack developer with 5+ years of experience building scalable web applications and futuristic interfaces. I specialize in React, Node.js, and cloud infrastructure — with a deep love for pixel-perfect UI.</p>
+      <p>When I'm not writing code, I'm exploring design systems, contributing to open-source, or writing about the future of the web. I believe great software is invisible — it just feels inevitable.</p>
+      <div class="about-tags">
+        <span class="tag">Html</span>
+        <span class="tag">Css</span>
+        <span class="tag">Javascript</span>
+        <span class="tag">Mysql</span>
+        <span class="tag">Python</span>
+        <span class="tag">C language</span>
+        <!-- <span class="tag"></span> -->
+        <!-- <span class="tag"></span> -->
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header fade-up">
+    <div class="section-tag">What I Do</div>
+    <h2 class="section-title">Skills &amp; Expertise</h2>
+  </div>
+ 
+  <div class="skills-grid">
+    <div class="skill-card fade-up">
+      <div class="skill-icon">⚡</div>
+      <div class="skill-name">Frontend</div>
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>React / Next.js</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>TypeScript</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>CSS / Animation</span><span>88%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88%"></div></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="skill-card fade-up">
+      <div class="skill-icon">🛰️</div>
+      <div class="skill-name">Backend</div>
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Node.js / Express</span><span>92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>PostgreSQL</span><span>85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>GraphQL</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="skill-card fade-up">
+      <div class="skill-icon">🌐</div>
+      <div class="skill-name">Cloud &amp; DevOps</div>
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>AWS / Vercel</span><span>87%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="87%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Docker / K8s</span><span>78%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>CI/CD Pipelines</span><span>83%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="83%"></div></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="skill-card fade-up">
+      <div class="skill-icon">🎨</div>
+      <div class="skill-name">Design</div>
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Figma</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Motion Design</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75%"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Three.js / WebGL</span><span>70%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- BLOG -->
+<section id="blog">
+  <div class="section-header fade-up">
+    <div class="section-tag">Thoughts &amp; Writing</div>
+    <h2 class="section-title">Latest Blog</h2>
+  </div>
+ 
+  <div class="blog-grid">
+    <article class="blog-card fade-up">
+      <div class="blog-img"><div class="blog-img-icon">🤖</div></div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span>May 2026</span>
+          <span class="blog-tag-pill">AI / ML</span>
+        </div>
+        <h3 class="blog-title">The Future of AI-Driven UI: Beyond Prompt Boxes</h3>
+        <p class="blog-excerpt">Exploring how generative AI is reshaping interface paradigms and why the next decade of UX will be unrecognizable.</p>
+        <div class="blog-read-more">Read Article</div>
+      </div>
+    </article>
+ 
+    <article class="blog-card fade-up">
+      <div class="blog-img" style="background: linear-gradient(135deg, rgba(255,0,255,0.1), rgba(0,245,255,0.15));"><div class="blog-img-icon">⚙️</div></div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span>Apr 2026</span>
+          <span class="blog-tag-pill">Engineering</span>
+        </div>
+        <h3 class="blog-title">Building Performant React Apps at Scale: Lessons Learned</h3>
+        <p class="blog-excerpt">From bundle splitting to virtual lists — practical patterns I've used to ship fast React applications to millions of users.</p>
+        <div class="blog-read-more">Read Article</div>
+      </div>
+    </article>
+ 
+    <article class="blog-card fade-up">
+      <div class="blog-img" style="background: linear-gradient(135deg, rgba(124,58,237,0.15), rgba(255,0,255,0.1));"><div class="blog-img-icon">🎨</div></div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span>Mar 2026</span>
+          <span class="blog-tag-pill">Design</span>
+        </div>
+        <h3 class="blog-title">Cyberpunk Aesthetics in Web Design: A Practical Guide</h3>
+        <p class="blog-excerpt">Neon glows, grid lines, and terminal fonts — a deep dive into crafting futuristic UI that actually converts.</p>
+        <div class="blog-read-more">Read Article</div>
+      </div>
+    </article>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header fade-up">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-title">Contact</h2>
+  </div>
+ 
+  <div class="contact-wrapper">
+    <div class="contact-info fade-up">
+      <div>
+        <h3 class="contact-title">Let's build something extraordinary.</h3>
+        <p class="contact-desc">Have a project in mind? Want to collaborate, or just say hello? I'm always open to interesting conversations.</p>
+      </div>
+      <div class="contact-links">
+        <a href="sorupdas280@gmail.com" class="contact-link">
+          <div class="contact-link-icon">✉</div>
+          sorupdas280@gmail.com
+        </a>
+        <a href="https://x.com/music_xns" class="contact-link">
+          <div class="contact-link-icon">𝕏</div>
+          @sorupdas
+        </a>
+        <a href="https://www.linkedin.com/in/sorup-das-588387332/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BdMt5h5erQDew6n1bdRaqTw%3D%3D" class="contact-link">
+          <div class="contact-link-icon">in</div>
+          linkedin.com/in/sorupdas
+        </a>
+        <a href="https://github.com/Dorasupa28" class="contact-link">
+          <div class="contact-link-icon">⌥</div>
+          github.com/sorupdas
+        </a>
+      </div>
+    </div>
+ 
+    <div class="contact-form fade-up">
+      <div class="form-group">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-input" placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-input" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Subject</label>
+        <input type="text" class="form-input" placeholder="What's this about?">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="Tell me about your project..."></textarea>
+      </div>
+      <button class="form-submit">Transmit Message →</button>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Sorup</div>
+  <div class="footer-copy">© 2026 Sorup Das. All systems online.</div>
+  <div class="footer-socials">
+    <a href="#" class="social-btn">𝕏</a>
+    <a href="#" class="social-btn">in</a>
+    <a href="#" class="social-btn">⌥</a>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+
+</html>
